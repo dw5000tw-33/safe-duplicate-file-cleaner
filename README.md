@@ -5,7 +5,7 @@
 
 [Latest release: v1.3.1](https://github.com/dw5000tw-33/safe-duplicate-file-cleaner/releases/tag/v1.3.1) · [支持 33 Works 持續開發｜Support development](https://payment.ecpay.com.tw/QuickCollect/PayData?UV8kunudvpag0i8o5BpVheak%2blji826yhTg%2f3%2bI2iDo%3d)
 
-> **V2.0 status:** The current public download remains v1.3.1. The V2.0 safety fix and release package are being prepared; the versioned ZIP and SHA-256 will be published on the Releases page when the package is finalized.
+> **V2.0 狀態：**目前公開下載仍是 v1.3.1；V2.0 安全修正與正式候選包正在整理，封包定稿後會在 Releases 公開版本 ZIP 與 SHA-256。\n> **V2.0 status:** The current public download remains v1.3.1. The V2.0 safety fix and release package are being prepared; the versioned ZIP and SHA-256 will be published on the Releases page when the package is finalized.
 
 ![33 Works](app/assets/33works-logo.png)
 
