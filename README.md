@@ -5,8 +5,12 @@
 
 [Latest release: v1.3.1](https://github.com/dw5000tw-33/safe-duplicate-file-cleaner/releases/tag/v1.3.1) · [支持 33 Works 持續開發｜Support development](https://payment.ecpay.com.tw/QuickCollect/PayData?UV8kunudvpag0i8o5BpVheak%2blji826yhTg%2f3%2bI2iDo%3d)
 
-> **V2.0 狀態：**目前公開下載仍是 v1.3.1；V2.0 安全修正與正式候選包正在整理，封包定稿後會在 Releases 公開版本 ZIP 與 SHA-256。
-> **V2.0 status:** The current public download remains v1.3.1. The V2.0 safety fix and release package are being prepared; the versioned ZIP and SHA-256 will be published on the Releases page when the package is finalized.
+> **[下載 v2.0.0-dev.3 免費預覽 ZIP](https://github.com/dw5000tw-33/safe-duplicate-file-cleaner/raw/refs/heads/main/downloads/33Works-Safe-Duplicate-Cleaner-v2.0.0-dev.3-preview.zip)** · 穩定版仍為 v1.3.1。Windows 11 需 Python 3.11 含 Tk。解壓至新資料夾，開啟 `v2/start-demo.cmd`。真實資料夾僅供掃描，暫存與還原限合成測試資料，無法釋放空間。請勿將私人檔案放入 `v2/test-artifacts`。
+>
+> SHA-256 `e6c41bb668efc61aa6e80ffca1165cf5234b3193574ed5ceb41e0db7204d374f`
+> **[Download v2.0.0-dev.3 free preview ZIP](https://github.com/dw5000tw-33/safe-duplicate-file-cleaner/raw/refs/heads/main/downloads/33Works-Safe-Duplicate-Cleaner-v2.0.0-dev.3-preview.zip)** · Stable remains v1.3.1. Windows 11 with Python 3.11 and Tk. Extract to a fresh folder and run `v2/start-demo.cmd`. Real folders are scan-only. Quarantine and restore are limited to synthetic fixtures and free no space. Keep personal files out of `v2/test-artifacts`.
+>
+> SHA-256 `e6c41bb668efc61aa6e80ffca1165cf5234b3193574ed5ceb41e0db7204d374f`
 
 ![33 Works](app/assets/33works-logo.png)
 
