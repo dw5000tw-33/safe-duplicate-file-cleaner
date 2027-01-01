@@ -5,6 +5,8 @@
 
 [Latest release: v1.3.1](https://github.com/dw5000tw-33/safe-duplicate-file-cleaner/releases/tag/v1.3.1) · [支持 33 Works 持續開發｜Support development](https://payment.ecpay.com.tw/QuickCollect/PayData?UV8kunudvpag0i8o5BpVheak%2blji826yhTg%2f3%2bI2iDo%3d)
 
+> **V2.0 status:** The current public download remains v1.3.1. The V2.0 safety fix and release package are being prepared; the versioned ZIP and SHA-256 will be published on the Releases page when the package is finalized.
+
 ![33 Works](app/assets/33works-logo.png)
 
 這是一套給 Windows 使用者的重複檔案整理工具。它不只比較檔名，而是先依副檔名與檔案大小篩選，再使用 SHA-256 核對檔案內容。
