@@ -12,6 +12,13 @@
 >
 > SHA-256 `e6c41bb668efc61aa6e80ffca1165cf5234b3193574ed5ceb41e0db7204d374f`
 
+## V2.0.0-dev.3 免費預覽｜Free preview
+
+- [Preview release and exact ZIP](https://github.com/dw5000tw-33/safe-duplicate-file-cleaner/releases/tag/v2.0.0-dev.3-preview)；[來源程式｜Preview source](v2/)。
+- Windows 11 + Python 3.11（Tk）。預覽 ZIP 397,469 bytes，SHA-256: `e6c41bb668efc61aa6e80ffca1165cf5234b3193574ed5ceb41e0db7204d374f`。
+- 真實資料夾只可唯讀掃描；暫存／還原只限工具產生的合成資料。不是完整 V2，也不會釋放真實磁碟空間。不要把私人檔案放進測試資料夾。下方資源回收筒、Windows 10/11 與無需 Python 的描述僅屬 v1.3.1 穩定版。
+- Real folders are scan-only. Quarantine and restore work only on synthetic test fixtures. This is not a full V2 release and cannot reclaim real disk space. Do not put private files into test fixtures. The Recycle Bin, Windows 10/11 and no-Python descriptions below apply to v1.3.1 only.
+
 ![33 Works](app/assets/33works-logo.png)
 
 這是一套給 Windows 使用者的重複檔案整理工具。它不只比較檔名，而是先依副檔名與檔案大小篩選，再使用 SHA-256 核對檔案內容。

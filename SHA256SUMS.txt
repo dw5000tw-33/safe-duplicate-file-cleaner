@@ -1,1 +1,2 @@
 95de733b2988292e9cf71bb963044de82e6fbed49c148e20224dfd0c7fca19de  Safe-Duplicate-File-Cleaner-Windows-v1.3.1.zip
+e6c41bb668efc61aa6e80ffca1165cf5234b3193574ed5ceb41e0db7204d374f  33Works-Safe-Duplicate-Cleaner-v2.0.0-dev.3-preview.zip
